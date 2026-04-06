@@ -1,0 +1,1011 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Scholars Elite Celebrity Golf Classic · April 24, 2026</title>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;0,900;1,800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --bg: #0A0515;
+      --bg2: #0F0820;
+      --card: #140E28;
+      --card2: #1C1438;
+      --border: #2E1D52;
+      --purple: #7B3FC4;
+      --fuchsia: #D63FCC;
+      --gold: #F5A623;
+      --green: #22C55E;
+      --text: #EDE8F8;
+      --sub: #B8A8D8;
+      --muted: #7060A0;
+      --grad: linear-gradient(135deg, #7B3FC4, #D63FCC);
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'DM Sans', sans-serif;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* ── HERO ── */
+    .hero {
+      min-height: 100vh;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 80px 20px 60px;
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 80% 60% at 50% -10%, #D63FCC38 0%, #7B3FC455 35%, var(--bg) 65%),
+        repeating-linear-gradient(60deg, rgba(255,255,255,0.015) 0, rgba(255,255,255,0.015) 1px, transparent 0, transparent 50%);
+      background-size: 100% 100%, 20px 20px;
+    }
+    .hero-glow {
+      position: absolute;
+      top: 20%;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, #D63FCC22 0%, #7B3FC415 40%, transparent 70%);
+      border-radius: 50%;
+      filter: blur(40px);
+      animation: pulse 4s ease-in-out infinite;
+    }
+    @keyframes pulse { 0%,100%{opacity:.6;transform:translateX(-50%) scale(1)} 50%{opacity:1;transform:translateX(-50%) scale(1.1)} }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 16px;
+      border-radius: 9999px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      background: var(--grad);
+      color: white;
+      margin-bottom: 24px;
+      position: relative;
+      box-shadow: 0 0 30px #D63FCC50;
+    }
+
+    .logo-mark {
+      margin-bottom: 20px;
+      position: relative;
+      display: inline-block;
+      filter: drop-shadow(0 0 24px #D63FCC60) drop-shadow(0 0 48px #7B3FC440);
+      animation: logoFloat 3s ease-in-out infinite;
+    }
+    @keyframes logoFloat { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-6px)} }
+
+    .hero h1 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: clamp(48px, 10vw, 88px);
+      font-weight: 900;
+      line-height: 0.95;
+      letter-spacing: -1px;
+      background: linear-gradient(135deg, #EDE8F8 0%, #D63FCC 60%, #7B3FC4 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 8px;
+      position: relative;
+    }
+    .hero h1 span {
+      font-style: italic;
+      font-size: 0.85em;
+    }
+    .hero-sub {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: clamp(18px, 4vw, 28px);
+      font-weight: 700;
+      letter-spacing: 4px;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+    .hero-details {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 8px 20px;
+      font-size: 14px;
+      color: var(--sub);
+      margin-bottom: 40px;
+      position: relative;
+    }
+    .hero-details span { display: flex; align-items: center; gap: 6px; }
+    .hero-details .dot { width: 4px; height: 4px; border-radius: 50%; background: var(--muted); }
+
+    .cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+      position: relative;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 16px 32px;
+      border-radius: 14px;
+      font-size: 15px;
+      font-weight: 700;
+      background: var(--grad);
+      color: white;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.2s;
+      box-shadow: 0 8px 32px #7B3FC450;
+    }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 12px 40px #7B3FC460; }
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 16px 32px;
+      border-radius: 14px;
+      font-size: 15px;
+      font-weight: 700;
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+    .btn-secondary:hover { border-color: var(--purple); background: var(--card2); }
+
+    /* ── SCROLL INDICATOR ── */
+    .scroll-hint {
+      position: absolute;
+      bottom: 32px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      color: var(--muted);
+      font-size: 11px;
+      letter-spacing: 2px;
+      animation: bounce 2s ease-in-out infinite;
+    }
+    @keyframes bounce { 0%,100%{transform:translateX(-50%) translateY(0)} 50%{transform:translateX(-50%) translateY(6px)} }
+
+    /* ── STATS BAR ── */
+    .stats-bar {
+      background: var(--card);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 28px 20px;
+    }
+    .stats-inner {
+      max-width: 900px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 24px;
+      text-align: center;
+    }
+    .stat-item {}
+    .stat-num {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 44px;
+      font-weight: 900;
+      line-height: 1;
+      background: var(--grad);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .stat-label { font-size: 12px; color: var(--muted); font-weight: 600; letter-spacing: 1px; margin-top: 4px; }
+
+    /* ── SECTIONS ── */
+    section { padding: 80px 20px; }
+    .section-inner { max-width: 960px; margin: 0 auto; }
+    .section-tag {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--fuchsia);
+      margin-bottom: 12px;
+    }
+    .section-title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: clamp(32px, 6vw, 52px);
+      font-weight: 900;
+      line-height: 1.05;
+      color: var(--text);
+      margin-bottom: 16px;
+    }
+    .section-sub { font-size: 15px; color: var(--sub); max-width: 560px; line-height: 1.7; }
+
+    /* ── TIERS ── */
+    .tiers-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-top: 40px;
+    }
+    .tier-card {
+      border-radius: 20px;
+      padding: 28px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+    .tier-card:hover { transform: translateY(-4px); border-color: var(--purple); }
+    .tier-card.featured {
+      border-color: var(--fuchsia);
+      background: linear-gradient(160deg, #1C1438, #140E28);
+      box-shadow: 0 0 40px #D63FCC20;
+    }
+    .tier-card.featured::before {
+      content: 'MOST POPULAR';
+      position: absolute;
+      top: 16px; right: -30px;
+      background: var(--grad);
+      color: white;
+      font-size: 9px;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      padding: 4px 40px;
+      transform: rotate(45deg);
+    }
+    .tier-icon { font-size: 32px; margin-bottom: 12px; }
+    .tier-name {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 22px;
+      font-weight: 900;
+      color: var(--text);
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+    .tier-price {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 42px;
+      font-weight: 900;
+      line-height: 1;
+      margin: 8px 0;
+      background: var(--grad);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .tier-price span { font-size: 18px; }
+    .tier-desc { font-size: 13px; color: var(--muted); margin-bottom: 16px; }
+    .tier-perks { list-style: none; display: flex; flex-direction: column; gap: 8px; margin-bottom: 20px; }
+    .tier-perks li {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--sub);
+    }
+    .tier-perks li::before { content: '✓'; color: var(--green); font-weight: 700; flex-shrink: 0; margin-top: 1px; }
+    .tier-btn {
+      display: block;
+      width: 100%;
+      padding: 12px;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: 700;
+      text-align: center;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+    .tier-btn-solid {
+      background: var(--grad);
+      color: white;
+      border: none;
+      box-shadow: 0 4px 20px #7B3FC440;
+    }
+    .tier-btn-solid:hover { box-shadow: 0 8px 30px #7B3FC450; transform: translateY(-1px); }
+    .tier-btn-outline {
+      background: transparent;
+      color: var(--sub);
+      border: 1px solid var(--border);
+    }
+    .tier-btn-outline:hover { border-color: var(--purple); color: var(--text); }
+
+    /* ── SCHEDULE ── */
+    .schedule-list { display: flex; flex-direction: column; gap: 0; margin-top: 40px; }
+    .schedule-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 20px;
+      padding: 20px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .schedule-time {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--fuchsia);
+      min-width: 80px;
+      padding-top: 2px;
+      flex-shrink: 0;
+    }
+    .schedule-event { font-size: 15px; font-weight: 600; color: var(--text); }
+    .schedule-note { font-size: 12px; color: var(--muted); margin-top: 2px; }
+
+    /* ── CAUSE ── */
+    .cause-card {
+      border-radius: 24px;
+      padding: 40px;
+      background: linear-gradient(135deg, #7B3FC422, #D63FCC15);
+      border: 1px solid #7B3FC455;
+      margin-top: 40px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+    @media (max-width: 640px) { .cause-card { grid-template-columns: 1fr; } }
+    .cause-title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 36px;
+      font-weight: 900;
+      color: var(--text);
+      line-height: 1.1;
+      margin-bottom: 12px;
+    }
+    .cause-body { font-size: 14px; color: var(--sub); line-height: 1.8; }
+    .goal-bar { margin-top: 24px; }
+    .goal-label { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); margin-bottom: 8px; font-weight: 600; }
+    .goal-track { height: 10px; border-radius: 9999px; background: var(--border); overflow: hidden; }
+    .goal-fill { height: 100%; border-radius: 9999px; background: var(--grad); width: 0%; transition: width 1.5s ease; }
+
+    /* ── VENUE ── */
+    .venue-card {
+      border-radius: 24px;
+      padding: 40px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      margin-top: 40px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+    @media (max-width: 640px) { .venue-card { grid-template-columns: 1fr; } }
+    .venue-info { }
+    .venue-name {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 28px;
+      font-weight: 900;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+    .venue-addr { font-size: 14px; color: var(--sub); line-height: 1.7; }
+    .venue-map {
+      border-radius: 16px;
+      background: var(--card2);
+      border: 1px solid var(--border);
+      height: 200px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      position: relative;
+    }
+    .venue-map iframe { width: 100%; height: 100%; border: none; border-radius: 16px; opacity: 0.85; }
+
+    /* ── REGISTRATION FORM ── */
+    #register {
+      background: var(--bg2);
+      border-top: 1px solid var(--border);
+    }
+    .form-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 40px;
+      margin-top: 40px;
+      max-width: 640px;
+      box-shadow: 0 0 60px #7B3FC415;
+    }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    @media (max-width: 560px) { .form-grid { grid-template-columns: 1fr; } }
+    .field { margin-bottom: 16px; }
+    .field label {
+      display: block;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    .field input, .field select, .field textarea {
+      width: 100%;
+      padding: 12px 16px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-family: 'DM Sans', sans-serif;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+      outline: none;
+      transition: border-color 0.2s;
+      color-scheme: dark;
+    }
+    .field input:focus, .field select:focus, .field textarea:focus { border-color: var(--purple); }
+    .field textarea { resize: none; }
+    .form-grid .field { margin-bottom: 0; }
+    .full { grid-column: 1 / -1; }
+
+    .tier-select-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 10px;
+      margin-top: 6px;
+    }
+    .tier-radio { display: none; }
+    .tier-radio-label {
+      display: block;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.15s;
+      background: var(--bg);
+    }
+    .tier-radio-label:hover { border-color: var(--purple); }
+    .tier-radio:checked + .tier-radio-label {
+      border-color: var(--fuchsia);
+      background: #D63FCC18;
+    }
+    .tr-name { font-size: 12px; font-weight: 800; color: var(--text); display: block; }
+    .tr-price { font-family: 'Barlow Condensed', sans-serif; font-size: 18px; font-weight: 900; color: var(--fuchsia); display: block; }
+
+    .submit-btn {
+      width: 100%;
+      padding: 16px;
+      border-radius: 14px;
+      font-size: 16px;
+      font-weight: 700;
+      font-family: 'DM Sans', sans-serif;
+      background: var(--grad);
+      color: white;
+      border: none;
+      cursor: pointer;
+      transition: all 0.2s;
+      box-shadow: 0 8px 32px #7B3FC440;
+      margin-top: 8px;
+    }
+    .submit-btn:hover { transform: translateY(-2px); box-shadow: 0 12px 40px #7B3FC450; }
+    .submit-btn:disabled { opacity: 0.6; cursor: default; transform: none; }
+
+    .payment-note {
+      margin-top: 16px;
+      padding: 16px;
+      border-radius: 12px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--sub);
+      line-height: 1.7;
+    }
+    .payment-note strong { color: var(--gold); }
+
+    /* ── SUCCESS ── */
+    .success-msg {
+      display: none;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    .success-msg.show { display: block; }
+    .success-emoji { font-size: 56px; margin-bottom: 16px; }
+    .success-title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 32px;
+      font-weight: 900;
+      color: var(--green);
+      margin-bottom: 8px;
+    }
+    .success-body { font-size: 15px; color: var(--sub); }
+
+    /* ── FOOTER ── */
+    footer {
+      padding: 40px 20px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+    }
+    footer p { font-size: 13px; color: var(--muted); }
+    footer a { color: var(--fuchsia); text-decoration: none; }
+
+    /* ── ANIMATIONS ── */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    .fade-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 768px) {
+      section { padding: 60px 20px; }
+      .form-card { padding: 24px; }
+      .cause-card, .venue-card { padding: 24px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ── HERO ────────────────────────────────────────────────────────────────── -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-glow"></div>
+
+  <div class="badge">⛳ Charity Golf Classic</div>
+
+  <div class="logo-mark">
+    <svg width="90" height="90" viewBox="0 0 200 200" fill="none">
+      <defs>
+        <linearGradient id="hg" x1="0" y1="0" x2="200" y2="200" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#7B3FC4"/>
+          <stop offset="100%" stop-color="#D63FCC"/>
+        </linearGradient>
+        <path id="htop" d="M 14,100 A 86,86 0 1,1 186,100"/>
+        <path id="hbot" d="M 26,114 A 76,76 0 0,0 174,114"/>
+      </defs>
+      <circle cx="100" cy="100" r="88" stroke="url(#hg)" stroke-width="6" fill="none"/>
+      <circle cx="100" cy="100" r="60" stroke="url(#hg)" stroke-width="5.5" fill="none"/>
+      <line x1="100" y1="12" x2="100" y2="188" stroke="url(#hg)" stroke-width="5"/>
+      <line x1="12" y1="100" x2="188" y2="100" stroke="url(#hg)" stroke-width="5"/>
+      <path d="M 40,100 Q 54,54 100,40 Q 72,72 40,100 Z" stroke="url(#hg)" stroke-width="4" fill="none"/>
+      <path d="M 100,40 Q 146,54 160,100 Q 128,72 100,40 Z" stroke="url(#hg)" stroke-width="4" fill="none"/>
+      <path d="M 40,100 Q 54,146 100,160 Q 72,128 40,100 Z" stroke="url(#hg)" stroke-width="4" fill="none"/>
+      <path d="M 160,100 Q 146,146 100,160 Q 128,128 160,100 Z" stroke="url(#hg)" stroke-width="4" fill="none"/>
+      <text font-family="'Barlow Condensed',sans-serif" font-size="15.5" font-weight="900" letter-spacing="6" fill="url(#hg)">
+        <textPath href="#htop" start-offset="10%">SCHOLARS ELITE</textPath>
+      </text>
+      <circle cx="15" cy="138" r="4.5" fill="url(#hg)"/>
+      <circle cx="185" cy="138" r="4.5" fill="url(#hg)"/>
+      <text font-family="'Barlow Condensed',sans-serif" font-size="13" font-weight="900" letter-spacing="8" fill="url(#hg)">
+        <textPath href="#hbot" start-offset="20%">ACADEMY</textPath>
+      </text>
+    </svg>
+  </div>
+
+  <h1>Celebrity<br/><span>Golf Classic</span></h1>
+  <div class="hero-sub">Bigger Than The Game</div>
+
+  <div class="hero-details">
+    <span>📅 Thursday, April 24, 2026</span>
+    <span class="dot"></span>
+    <span>🏌️ Valleybrook Country Club</span>
+    <span class="dot"></span>
+    <span>📍 Blackwood, NJ</span>
+    <span class="dot"></span>
+    <span>🕐 Shotgun Start: 10:00 AM</span>
+  </div>
+
+  <div class="cta-group">
+    <a href="#register" class="btn-primary">Register Now →</a>
+    <a href="#tiers" class="btn-secondary">View Sponsorships</a>
+  </div>
+
+  <div class="scroll-hint">
+    <span>SCROLL</span>
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+  </div>
+</section>
+
+<!-- ── STATS ────────────────────────────────────────────────────────────────── -->
+<div class="stats-bar fade-up">
+  <div class="stats-inner">
+    <div class="stat-item">
+      <div class="stat-num">$50K</div>
+      <div class="stat-label">Fundraising Goal</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">33+</div>
+      <div class="stat-label">D1 Offers in 3 Years</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">30</div>
+      <div class="stat-label">Athletes Supported</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">3</div>
+      <div class="stat-label">Competitive Teams</div>
+    </div>
+  </div>
+</div>
+
+<!-- ── CAUSE ────────────────────────────────────────────────────────────────── -->
+<section>
+  <div class="section-inner">
+    <div class="fade-up">
+      <div class="section-tag">Why It Matters</div>
+      <h2 class="section-title">Playing for More<br/>Than a Trophy</h2>
+      <p class="section-sub">Every dollar raised supports Scholars Elite Academy — a New Jersey girls basketball program developing elite student-athletes and opening doors to college opportunities.</p>
+    </div>
+
+    <div class="cause-card fade-up">
+      <div>
+        <div class="cause-title">Invest in the<br/>Next Generation</div>
+        <p class="cause-body">Scholars Elite Basketball Academy is a premier girls basketball development program based in New Jersey, operating 15U, 16U, and 17U teams. Our athletes earn D1 college offers, ESPNW recognition, and #1 seeds — but more importantly, they develop the character to carry those opportunities through life.</p>
+        <p class="cause-body" style="margin-top:12px;">Your participation directly funds player development, tournament travel, college exposure events, and scholarships for athletes who deserve the opportunity.</p>
+      </div>
+      <div>
+        <div style="font-size:13px;color:var(--muted);font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:20px;">Program Highlights</div>
+        <div style="display:flex;flex-direction:column;gap:14px;">
+          <div style="display:flex;align-items:flex-start;gap:12px;">
+            <div style="width:36px;height:36px;border-radius:10px;background:#D63FCC18;border:1px solid #D63FCC44;display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0;">🏆</div>
+            <div><div style="font-size:14px;font-weight:700;color:var(--text);">17U — #1 NEYC Open</div><div style="font-size:12px;color:var(--muted);">12-3 Record · Elite 100 Invite</div></div>
+          </div>
+          <div style="display:flex;align-items:flex-start;gap:12px;">
+            <div style="width:36px;height:36px;border-radius:10px;background:#7B3FC418;border:1px solid #7B3FC444;display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0;">🎯</div>
+            <div><div style="font-size:14px;font-weight:700;color:var(--text);">16U — 9+ D1 Commitments</div><div style="font-size:12px;color:var(--muted);">10-1 Record · ESPNW Camp Invites</div></div>
+          </div>
+          <div style="display:flex;align-items:flex-start;gap:12px;">
+            <div style="width:36px;height:36px;border-radius:10px;background:#22C55E18;border:1px solid #22C55E44;display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0;">⭐</div>
+            <div><div style="font-size:14px;font-weight:700;color:var(--text);">Nasiaah Russell '26</div><div style="font-size:12px;color:var(--muted);">Committed to St. John's University</div></div>
+          </div>
+        </div>
+        <div class="goal-bar" style="margin-top:24px;">
+          <div class="goal-label"><span>Fundraising Goal</span><span style="color:var(--fuchsia)">$50,000</span></div>
+          <div class="goal-track"><div class="goal-fill" id="goalFill"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── SPONSORSHIP TIERS ─────────────────────────────────────────────────────── -->
+<section id="tiers" style="background:var(--bg2);">
+  <div class="section-inner">
+    <div class="fade-up">
+      <div class="section-tag">Sponsorship Opportunities</div>
+      <h2 class="section-title">Join the Cause.<br/>Choose Your Impact.</h2>
+      <p class="section-sub">From individual golfers to corporate partners, there's a way to make your mark at the Scholars Elite Celebrity Golf Classic.</p>
+    </div>
+
+    <div class="tiers-grid fade-up">
+      <!-- Individual Player -->
+      <div class="tier-card">
+        <div class="tier-icon">⛳</div>
+        <div class="tier-name">Individual</div>
+        <div class="tier-price"><span>$</span>150</div>
+        <div class="tier-desc">One player registration</div>
+        <ul class="tier-perks">
+          <li>1 golfer — 18 holes</li>
+          <li>Breakfast & lunch included</li>
+          <li>Complimentary gift bag</li>
+          <li>Prizes &amp; awards ceremony</li>
+        </ul>
+        <a href="#register" class="tier-btn tier-btn-outline">Register →</a>
+      </div>
+
+      <!-- Foursome -->
+      <div class="tier-card featured">
+        <div class="tier-icon">🏌️</div>
+        <div class="tier-name">Foursome</div>
+        <div class="tier-price"><span>$</span>500</div>
+        <div class="tier-desc">4-person team — save $100</div>
+        <ul class="tier-perks">
+          <li>4 golfers — 18 holes</li>
+          <li>Breakfast &amp; lunch for all</li>
+          <li>Complimentary gift bags × 4</li>
+          <li>Team name on scoreboard</li>
+          <li>Prizes &amp; awards ceremony</li>
+        </ul>
+        <a href="#register" class="tier-btn tier-btn-solid">Register Team →</a>
+      </div>
+
+      <!-- Gold Sponsor -->
+      <div class="tier-card">
+        <div class="tier-icon">🥇</div>
+        <div class="tier-name">Gold Sponsor</div>
+        <div class="tier-price"><span>$</span>2,500</div>
+        <div class="tier-desc">Corporate sponsorship</div>
+        <ul class="tier-perks">
+          <li>Foursome (4 golfers)</li>
+          <li>Hole sponsorship + banner</li>
+          <li>Logo on all event materials</li>
+          <li>Program recognition</li>
+          <li>Social media feature</li>
+        </ul>
+        <a href="#register" class="tier-btn tier-btn-outline">Sponsor →</a>
+      </div>
+
+      <!-- Presenting Sponsor -->
+      <div class="tier-card">
+        <div class="tier-icon">👑</div>
+        <div class="tier-name">Presenting</div>
+        <div class="tier-price"><span>$</span>10K</div>
+        <div class="tier-desc">Title presenting sponsor</div>
+        <ul class="tier-perks">
+          <li>Two foursomes (8 golfers)</li>
+          <li>Name in event title</li>
+          <li>Premium banner placement</li>
+          <li>Speaking opportunity</li>
+          <li>Year-round program partnership</li>
+          <li>First right of refusal for 2027</li>
+        </ul>
+        <a href="#register" class="tier-btn tier-btn-outline">Contact Us →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── SCHEDULE ──────────────────────────────────────────────────────────────── -->
+<section>
+  <div class="section-inner">
+    <div class="fade-up">
+      <div class="section-tag">Day of Event</div>
+      <h2 class="section-title">April 24 Schedule</h2>
+    </div>
+    <div class="schedule-list fade-up">
+      <div class="schedule-item">
+        <div class="schedule-time">8:00 AM</div>
+        <div><div class="schedule-event">Registration &amp; Breakfast</div><div class="schedule-note">Check in, receive gift bags, enjoy breakfast buffet</div></div>
+      </div>
+      <div class="schedule-item">
+        <div class="schedule-time">9:30 AM</div>
+        <div><div class="schedule-event">Welcome Remarks</div><div class="schedule-note">Program introduction and charity overview</div></div>
+      </div>
+      <div class="schedule-item">
+        <div class="schedule-time">10:00 AM</div>
+        <div><div class="schedule-event">🏌️ Shotgun Start</div><div class="schedule-note">All groups tee off simultaneously — 18-hole scramble format</div></div>
+      </div>
+      <div class="schedule-item">
+        <div class="schedule-time">2:30 PM</div>
+        <div><div class="schedule-event">Awards Luncheon</div><div class="schedule-note">Lunch, scoring results, hole prizes, silent auction close</div></div>
+      </div>
+      <div class="schedule-item">
+        <div class="schedule-time">4:00 PM</div>
+        <div><div class="schedule-event">Awards Ceremony</div><div class="schedule-note">Championship recognition, scholarship presentations, closing</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── VENUE ────────────────────────────────────────────────────────────────── -->
+<section style="background:var(--bg2);">
+  <div class="section-inner">
+    <div class="fade-up">
+      <div class="section-tag">Location</div>
+      <h2 class="section-title">Valleybrook<br/>Country Club</h2>
+    </div>
+    <div class="venue-card fade-up">
+      <div class="venue-info">
+        <div class="venue-name">Valleybrook Country Club</div>
+        <div class="venue-addr">
+          200 Golfview Drive<br/>
+          Blackwood, NJ 08012<br/><br/>
+          <strong style="color:var(--text)">18-hole championship course</strong><br/>
+          Conveniently located off I-295 in South Jersey<br/><br/>
+          <a href="https://maps.google.com/?q=Valleybrook+Country+Club+Blackwood+NJ" target="_blank" style="color:var(--fuchsia);text-decoration:none;font-weight:600;font-size:13px;">📍 Get Directions →</a>
+        </div>
+      </div>
+      <div class="venue-map">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3057.8!2d-75.04!3d39.79!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c6c2e9a3b7c5d7%3A0x1!2sValleybrook+Country+Club%2C+Blackwood%2C+NJ!5e0!3m2!1sen!2sus!4v1"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Valleybrook Country Club Map">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── REGISTRATION FORM ───────────────────────────────────────────────────── -->
+<section id="register">
+  <div class="section-inner">
+    <div class="fade-up">
+      <div class="section-tag">Reserve Your Spot</div>
+      <h2 class="section-title">Register Now</h2>
+      <p class="section-sub">Spots are limited. Secure your registration today for the Scholars Elite Celebrity Golf Classic.</p>
+    </div>
+
+    <div class="form-card fade-up">
+
+      <!-- Success State -->
+      <div class="success-msg" id="successMsg">
+        <div class="success-emoji">🎉</div>
+        <div class="success-title">You're Registered!</div>
+        <p class="success-body" id="successBody">We've received your registration. Payment instructions will be sent to your email within 24 hours. See you on April 24th at Valleybrook!</p>
+      </div>
+
+      <!-- Form -->
+      <form name="golf-registration" netlify netlify-honeypot="bot-field" id="regForm">
+        <input type="hidden" name="form-name" value="golf-registration"/>
+        <p hidden><input name="bot-field"/></p>
+
+        <div class="form-grid">
+          <div class="field">
+            <label>First Name *</label>
+            <input type="text" name="first_name" required placeholder="Keil"/>
+          </div>
+          <div class="field">
+            <label>Last Name *</label>
+            <input type="text" name="last_name" required placeholder="Moore"/>
+          </div>
+          <div class="field">
+            <label>Email Address *</label>
+            <input type="email" name="email" required placeholder="you@email.com"/>
+          </div>
+          <div class="field">
+            <label>Phone Number</label>
+            <input type="tel" name="phone" placeholder="(555) 123-4567"/>
+          </div>
+          <div class="field">
+            <label>Company / Organization</label>
+            <input type="text" name="company" placeholder="The Westview Group"/>
+          </div>
+          <div class="field">
+            <label>Number of Golfers *</label>
+            <select name="num_golfers" required>
+              <option value="">Select...</option>
+              <option value="1">1 — Individual ($150)</option>
+              <option value="2">2 ($300)</option>
+              <option value="3">3 ($450)</option>
+              <option value="4">4 — Foursome ($500)</option>
+            </select>
+          </div>
+          <div class="field full">
+            <label>Select Package / Tier *</label>
+            <div class="tier-select-grid">
+              <div>
+                <input type="radio" name="tier" id="t1" value="Individual - $150" class="tier-radio" required/>
+                <label for="t1" class="tier-radio-label">
+                  <span class="tr-name">Individual</span>
+                  <span class="tr-price">$150</span>
+                </label>
+              </div>
+              <div>
+                <input type="radio" name="tier" id="t2" value="Foursome - $500" class="tier-radio"/>
+                <label for="t2" class="tier-radio-label">
+                  <span class="tr-name">Foursome</span>
+                  <span class="tr-price">$500</span>
+                </label>
+              </div>
+              <div>
+                <input type="radio" name="tier" id="t3" value="Gold Sponsor - $2,500" class="tier-radio"/>
+                <label for="t3" class="tier-radio-label">
+                  <span class="tr-name">Gold Sponsor</span>
+                  <span class="tr-price">$2,500</span>
+                </label>
+              </div>
+              <div>
+                <input type="radio" name="tier" id="t4" value="Presenting Sponsor - $10,000" class="tier-radio"/>
+                <label for="t4" class="tier-radio-label">
+                  <span class="tr-name">Presenting</span>
+                  <span class="tr-price">$10K</span>
+                </label>
+              </div>
+            </div>
+          </div>
+          <div class="field full">
+            <label>Golfer Names (list all golfers in your group)</label>
+            <textarea name="golfer_names" rows="3" placeholder="e.g. John Smith, Jane Doe, Mike Johnson, Sarah Williams"></textarea>
+          </div>
+          <div class="field full">
+            <label>T-Shirt Size(s)</label>
+            <input type="text" name="shirt_sizes" placeholder="e.g. L, XL, M, XL"/>
+          </div>
+          <div class="field full">
+            <label>Special Requests / Dietary Needs</label>
+            <textarea name="notes" rows="2" placeholder="Anything we should know..."></textarea>
+          </div>
+        </div>
+
+        <button type="submit" class="submit-btn" id="submitBtn">
+          Complete Registration →
+        </button>
+
+        <div class="payment-note">
+          <strong>Payment Instructions</strong> — After submitting, you'll receive an email with payment options including Venmo, Zelle, or check. Your spot is held for 48 hours pending payment confirmation. Questions? Email <a href="mailto:Keil@scholarselitegirls.com" style="color:var(--fuchsia)">Keil@scholarselitegirls.com</a>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ────────────────────────────────────────────────────────────────── -->
+<footer>
+  <div style="margin-bottom:16px;">
+    <svg width="48" height="48" viewBox="0 0 200 200" fill="none" style="opacity:0.6">
+      <defs>
+        <linearGradient id="fg" x1="0" y1="0" x2="200" y2="200" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#7B3FC4"/><stop offset="100%" stop-color="#D63FCC"/>
+        </linearGradient>
+      </defs>
+      <circle cx="100" cy="100" r="88" stroke="url(#fg)" stroke-width="6" fill="none"/>
+      <circle cx="100" cy="100" r="60" stroke="url(#fg)" stroke-width="5.5" fill="none"/>
+      <line x1="100" y1="12" x2="100" y2="188" stroke="url(#fg)" stroke-width="5"/>
+      <line x1="12" y1="100" x2="188" y2="100" stroke="url(#fg)" stroke-width="5"/>
+      <path d="M 40,100 Q 54,54 100,40 Q 72,72 40,100 Z" stroke="url(#fg)" stroke-width="4" fill="none"/>
+      <path d="M 100,40 Q 146,54 160,100 Q 128,72 100,40 Z" stroke="url(#fg)" stroke-width="4" fill="none"/>
+      <path d="M 40,100 Q 54,146 100,160 Q 72,128 40,100 Z" stroke="url(#fg)" stroke-width="4" fill="none"/>
+      <path d="M 160,100 Q 146,146 100,160 Q 128,128 160,100 Z" stroke="url(#fg)" stroke-width="4" fill="none"/>
+    </svg>
+  </div>
+  <p style="font-family:'Barlow Condensed',sans-serif;font-size:18px;font-weight:800;letter-spacing:2px;color:var(--sub);margin-bottom:8px;">SCHOLARS ELITE ACADEMY</p>
+  <p>Bigger Than The Game · April 24, 2026 · Valleybrook Country Club, Blackwood, NJ</p>
+  <p style="margin-top:8px;">Questions? <a href="mailto:Keil@scholarselitegirls.com">Keil@scholarselitegirls.com</a> · <a href="https://scholarselitegirls.org">scholarselitegirls.org</a></p>
+</footer>
+
+<script>
+  // ── Scroll animations
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+  // ── Goal bar animation
+  setTimeout(() => {
+    const fill = document.getElementById('goalFill');
+    if(fill) fill.style.width = '12%'; // shows progress toward goal
+  }, 800);
+
+  // ── Form submission
+  const form = document.getElementById('regForm');
+  const successMsg = document.getElementById('successMsg');
+  const submitBtn = document.getElementById('submitBtn');
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Submitting…';
+
+    const formData = new FormData(form);
+    const tier = formData.get('tier') || 'Not selected';
+    const firstName = formData.get('first_name');
+    const email = formData.get('email');
+
+    try {
+      const response = await fetch('/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams(formData).toString()
+      });
+
+      if(response.ok) {
+        form.style.display = 'none';
+        successMsg.classList.add('show');
+        document.getElementById('successBody').textContent =
+          `Thanks, ${firstName}! We've received your ${tier} registration. Payment details will be sent to ${email} within 24 hours. See you on April 24th!`;
+        window.scrollTo({ top: document.getElementById('register').offsetTop, behavior: 'smooth' });
+      } else {
+        throw new Error('Submission failed');
+      }
+    } catch(err) {
+      submitBtn.disabled = false;
+      submitBtn.textContent = 'Complete Registration →';
+      alert('There was an issue submitting the form. Please email Keil@scholarselitegirls.com directly.');
+    }
+  });
+</script>
+</body>
+</html>
